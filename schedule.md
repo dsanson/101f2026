@@ -125,7 +125,9 @@ title: Schedule
   - [Slides](slides/meaning.md)
 
 - - W 11/18
-  - TBD by class
+  - What is Art?
+  - \ \ 
+  - [Slides](slides/art.md)
 
 - - []{rowspan=2} &nbsp;
   - M 11/23 
@@ -137,12 +139,12 @@ title: Schedule
 
 - - []{rowspan=2} 15
   - M 11/30
-  - TBD by class
+  - Review Session
 
 - - W 12/2
-  - TBD by class
+  - No class meeting.
 
 - - []{rowspan=2} Final
-  - M 12/7 -- 12/12
-  - Date and time of final exam TBD by registrar
+  - W 12/9
+  - 6:40--8:40pm, in the usual classroom.
 :::
